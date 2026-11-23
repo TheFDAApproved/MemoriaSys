@@ -112,4 +112,4 @@ memoria/
 
 ## Development Team
 
-Developed by **Team DND** from the Bachelor of Science in Information Technology (BSIT) program at **Mandaue City College (MCC)** in partnership with the **Mandaue City Department of General Services (DGS)**:
+Developed by **Team DND** from the Bachelor of Science in Information Technology (BSIT) program at **Mandaue City College (MCC)**
