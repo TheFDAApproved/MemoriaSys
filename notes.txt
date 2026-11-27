@@ -18,3 +18,10 @@ auto-save/auto-suggest for all inputs hmphh..
 
 new sql.txt, sql_dummy... change data dictionary, erd, db design...
 i hate css diha ko nalangan?? wth
+
+
+C:\laragon\bin\cronical (for sms auto send)
+* * * * * cmd /c "C:\laragon\bin\php\php-8.3.33-Win32-vs16-x64\php.exe" "C:\path\to\cron_send_sms_alerts.php"
+
+laragon procfile right click laragon interface > laragon > procfile something haha:
+Cronical: autorun "cmd /c taskkill /F /IM Cronical.exe 2>nul & timeout /t 2 >nul & Cronical.exe --console" PWD=C:\laragon\bin\cronical
